@@ -10,7 +10,9 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // smug (it already decided). The twist: the human's exasperated sigh — the
 // very reaction to being doubted — is itself the proof of humanity. It lands
 // on the human it is aimed at, in one breath, with no warm-up.
-const ENTRY = "Please click every traffic light to prove you're human \u2014 though honestly, the sigh you just gave us already did.";
+// Revised: dropped "honestly," — the smugness lands harder without the
+// filler word, and the shorter line hits faster on first read.
+const ENTRY = "Please click every traffic light to prove you're human \u2014 though the sigh you just gave us already did.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
